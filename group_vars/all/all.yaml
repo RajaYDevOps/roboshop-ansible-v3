@@ -1,0 +1,10 @@
+MONGODB_HOST: mongodb-{{ env }}-{{ env }}.daws-90s.sbs
+REDIS_HOST: redis-{{ env }}.daws-90s.sbs
+CATALOGUE_HOST: catalogue-{{ env }}.daws-90s.sbs
+MYSQL_HOST: mysql-{{ env }}.daws-90s.sbs
+CART_HOST: cart-{{ env }}.daws-90s.sbs
+RABBITMQ_HOST: rabbitmq-{{ env }}.daws-90s.sbs
+USER_HOST: user-{{ env }}.daws-90s.sbs
+PAYMENT_HOST: payment-{{ env }}.daws-90s.sbs
+SHIPPING_HOST: shipping-{{ env }}.daws-90s.sbs
+#FRONTEND_HOST: frontend-{{ env }}.daws-90s.sbs
