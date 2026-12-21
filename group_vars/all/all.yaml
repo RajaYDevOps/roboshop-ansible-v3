@@ -8,3 +8,13 @@ USER_HOST: user-{{ env }}.daws-90s.sbs
 PAYMENT_HOST: payment-{{ env }}.daws-90s.sbs
 SHIPPING_HOST: shipping-{{ env }}.daws-90s.sbs
 #FRONTEND_HOST: frontend-{{ env }}.daws-90s.sbs
+
+
+# ## AWS secret manager ##
+# mysql_root_user: "{{ lookup('amazon.aws.aws_secret', 'roboshop/dev/ansible', region='us-east-1') | from_json | json_query('mysql_root_user') }}"
+# mysql_root_password: "{{ lookup('amazon.aws.aws_secret', 'roboshop/dev/ansible', region='us-east-1') | from_json | json_query('mysql_root_password') }}"
+
+
+# AWS secret manager ##
+ansible_user: "{{ lookup('amazon.aws.aws_secret', 'roboshop/dev/ansible', region='us-east-1') | from_json | json_query('ansible_user') }}"
+ansible_password: "{{ lookup('amazon.aws.aws_secret', 'roboshop/dev/ansible', region='us-east-1') | from_json | json_query('ansible_password') }}"
