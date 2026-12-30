@@ -8,6 +8,12 @@
   package:
     name: mysql-server
     state: present
+- name: install boto3 botocore
+  pip:
+    name:
+    - boto3
+    - botocore
+    executable: pip3.9
 - name: start and enable mysql
   service:
     state: started
@@ -15,4 +21,4 @@
     name: mysqld
 - name: setup root ansible_password
   #command: mysql_secure_installation --set-root-pass "{{ MYSQL_ROOT_PASSWORD }}"
-  command: mysql_secure_installation --set-root-pass "{{ root_password.msql_root_pssword }}"
+  command: mysql_secure_installation --set-root-pass "{{ root_password.msql_root_password }}"
